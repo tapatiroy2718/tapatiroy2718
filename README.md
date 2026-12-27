@@ -77,7 +77,7 @@
 <table>
   <tr>
     <td width="50%" valign="top"><b><a href="https://github.com/tapatiroy2718/Superstore-Sales-Analysis">Discounts above 20% lose money</a></b><br/><sub>They cost a retailer $135,376, and 97% of those order lines made a loss.</sub></td>
-    <td width="50%" valign="top"><b><a href="https://github.com/tapatiroy2718/Pro-Kabaddi-League-Analysis">Defence wins Kabaddi matches</a></b><br/><sub>Across 10 seasons, tackle success tracks winning more closely than raid success.</sub></td>
+    <td width="50%" valign="top"><b><a href="https://github.com/tapatiroy2718/Pro-Kabaddi-League-Analysis">Defence matters more in Kabaddi</a></b><br/><sub>In the 4 seasons with tackle data, tackle success tracked winning more closely than raid success.</sub></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><b><a href="https://github.com/tapatiroy2718/COVID19-Analysis">The biggest wave was not the deadliest</a></b><br/><sub>COVID-19 cases peaked in January 2022, a year after deaths did.</sub></td>
@@ -91,7 +91,7 @@
 
 ### Education and courses
 
-| Course | Where |
+| Course | Details |
 |---|---|
 | B.Tech, Biotechnology with Artificial Intelligence | Techno India University, Kolkata |
 | AWS (Amazon Web Services) course | Completed |
